@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yemi Makeup — Yemi Enterprise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --stone:#E7E5E2; --taupe:#D5D1CB; --charcoal:#3A3A3A; --ink:#111111; --ink-soft:#5F5F5F;
+    --gold:#C7B18A; --gold-soft:rgba(199,177,138,0.35); --silver:#C8CDD2;
+    --glass:rgba(255,255,255,0.18); --glass-strong:rgba(255,255,255,0.55); --border:rgba(255,255,255,0.35);
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--stone);color:var(--ink);font-family:'Manrope',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .container{max-width:1300px;margin:0 auto;padding:0 48px;}
+  .eyebrow{font-size:11px;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);font-weight:600;}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 34px;font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;border-radius:100px;border:1px solid transparent;cursor:pointer;transition:all .5s var(--ease);}
+  .btn-primary{background:var(--ink);color:var(--stone);}
+  .btn-primary:hover{background:var(--gold);color:var(--ink);transform:translateY(-2px);box-shadow:0 12px 30px -8px rgba(199,177,138,0.6);}
+  .btn-outline{background:transparent;color:var(--ink);border:1px solid rgba(17,17,17,0.35);}
+  .btn-outline:hover{border-color:var(--ink);background:var(--ink);color:var(--stone);transform:translateY(-2px);}
+  header{position:fixed;top:22px;left:0;right:0;z-index:1000;display:flex;justify-content:center;pointer-events:none;}
+  .nav-wrap{pointer-events:auto;width:min(1180px, calc(100% - 48px));display:flex;align-items:center;justify-content:space-between;padding:14px 22px 14px 28px;border-radius:100px;background:rgba(231,229,226,0.55);border:1px solid rgba(255,255,255,0.5);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);box-shadow:0 8px 32px -12px rgba(17,17,17,0.15);}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:23px;letter-spacing:0.06em;display:flex;align-items:baseline;gap:8px;}
+  .logo em{font-style:italic;color:var(--gold);}
+  .logo span{font-size:9px;letter-spacing:0.3em;color:var(--ink-soft);font-family:'Manrope',sans-serif;text-transform:uppercase;}
+  nav ul{list-style:none;display:flex;gap:38px;align-items:center;}
+  nav a{font-size:12px;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;}
+  @media (max-width:720px){ nav ul{display:none;} }
+
+  .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;padding:140px 24px 80px;overflow:hidden;text-align:center;}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 900px 500px at 20% 20%, rgba(199,177,138,0.22), transparent 60%),radial-gradient(ellipse 700px 600px at 85% 80%, rgba(200,205,210,0.25), transparent 60%);z-index:0;}
+  .hero-inner{position:relative;z-index:2;max-width:640px;}
+  .hero-ring{width:120px;height:120px;border:1px solid var(--gold-soft);border-radius:50%;margin:0 auto 34px;display:flex;align-items:center;justify-content:center;position:relative;}
+  .hero-ring::before{content:'';position:absolute;inset:14px;border:1px solid rgba(17,17,17,0.08);border-radius:50%;}
+  .hero-ring svg{width:34px;height:34px;stroke:var(--gold);}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(40px,6vw,68px);line-height:1.05;margin:8px 0 22px;}
+  .hero h1 em{font-style:italic;color:var(--charcoal);}
+  .hero p{color:var(--ink-soft);font-size:16.5px;line-height:1.8;font-weight:300;margin-bottom:14px;}
+  .divider{width:64px;height:1px;background:linear-gradient(90deg, transparent, var(--gold), transparent);margin:26px auto;}
+  .notify{margin-top:40px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+  .back-link{display:inline-block;margin-top:54px;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid rgba(17,17,17,0.2);padding-bottom:4px;transition:.3s;}
+  .back-link:hover{color:var(--ink);border-color:var(--gold);}
+  footer{background:var(--ink);color:rgba(231,229,226,0.5);text-align:center;padding:34px 24px;font-size:12px;}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">YEMI <em>Enterprise</em><span>Est. — House of Beauty</span></a>
+    <nav><ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#brands">Brands</a></li>
+      <li><a href="index.html#booking">Book</a></li>
+    </ul></nav>
+    <a href="index.html#booking" class="btn btn-primary" style="padding:12px 26px;">Book Appointment</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-ring"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.3"><path d="M12 3c-4.4 0-8 3.1-8 7 0 2.1 1 3.9 2.7 5.2L6 19l3.6-1.3c.8.2 1.6.3 2.4.3 4.4 0 8-3.1 8-7s-3.6-7-8-7z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="eyebrow">02 — Yemi Makeup</div>
+    <h1>The studio is <em>almost ready.</em></h1>
+    <div class="divider"></div>
+    <p>Yemi Makeup's dedicated space is currently being composed. Editorial and bridal bookings are still open — reach us through the House and we will arrange your artist directly.</p>
+    <div class="notify">
+      <a href="index.html#booking" class="btn btn-primary">Book Appointment</a>
+      <a href="index.html" class="btn btn-outline">Return Home</a>
+    </div>
+    <a href="index.html" class="back-link">← Back to Yemi Enterprise</a>
+  </div>
+</section>
+
+<footer>© 2026 Yemi Enterprise. All rights reserved. — Quiet Opulence</footer>
+</body>
+</html>
